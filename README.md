@@ -23,12 +23,14 @@ Site engineers log defects on phones, outdoors, often in rain and cold and often
 Python, Django 5, PostgreSQL, Django REST Framework, HTMX, Bootstrap 5, Docker, GitHub Actions, pytest, Cypress.
 
 ## Run it locally
-Coming in SITE-71 (Django and PostgreSQL in Docker Compose).
-
-```bash
-cp .env.example .env
-docker compose up
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+python manage.py migrate
+python manage.py runserver
 ```
+Then open http://127.0.0.1:8000. Docker and PostgreSQL come in SITE-79.
 
 ## Documentation
 - [Architecture](docs/architecture.md)
